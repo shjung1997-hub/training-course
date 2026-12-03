@@ -1,0 +1,6 @@
+{
+  "name": "튼튼6 체력코치",
+  "description": "초등학교 6학년 학생의 체력 측정 결과를 바탕으로 수업 전 5~10분 맞춤 운동과 30초 짝꿍 자세 코칭을 제공하는 체육 학습 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
